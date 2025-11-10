@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./styles/weather.css" />
+    <link rel="stylesheet" href="./styles/index.css" />
+    <link rel="stylesheet" href="./styles/loader.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="title">Weather App</h1>
+
+        <form class="weather__form weather-block" id="weatherForm" autocomplete="off">
+            <label class="weather__form-label" for="inputCity">City:</label>
+            <input class="weather__form-input" type="text" id="inputCity" placeholder="e.g., Tel Aviv" autofocus />
+            <button type="submit" class="weather__form-button" id="searchBtn">Search</button>
+        </form>
+
+        <div class="weather__body weather-block">
+            <div class="weather__body-img">
+                <img id="weather-icon" alt="" />
+            </div>
+            <div class="weather__body-info">
+                <h2 class="info__city" id="city"></h2>
+                <h3 class="info__temperature" id="temperature"></h3>
+                <p class="info__description" id="description"></p>
+                <div id="loading" class="loader" role="status" aria-label="Loading" hidden></div>
+                <p class="info__error" id="errorMessage" class="error" aria-live="assertive"></p>
+            </div>
+        </div>
+        <div class="forecast__container weather-block">
+            <h3 class="forecast-title">5-day forecast</h3>
+            <ul id="forecast" class="forecast-list">
+                <li class="forecast-item"></li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

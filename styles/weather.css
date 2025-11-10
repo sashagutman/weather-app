@@ -1,0 +1,148 @@
+.title {
+    text-align: center;
+    color: rgb(9, 91, 136);
+    font-size: 28px;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+}
+
+/* form */
+.weather__form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.weather__form-label {
+    font-size: 16px;
+    color: rgb(100, 116, 139);
+}
+    
+.weather__form-input {
+    padding: 15px 14px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid rgb(230, 238, 245);
+    color: rgb(15, 23, 42);
+    width: min(400px, 100%);
+    box-shadow: 0 1px 0 rgba(2, 54, 83, 0.02);
+}
+
+.weather__form-button {
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    background-color: rgb(0, 119, 181);
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    font-weight: 600;
+    transition: transform .08s ease, background .2s ease, box-shadow .2s ease;
+    box-shadow: 0 6px 16px rgba(0, 119, 181, 0.25);
+}
+
+.weather__form-button:hover {
+    background: rgb(10, 106, 161);
+    transform: translateY(-1px);
+}
+
+.weather__form-button:active {
+    background: rgb(9, 91, 136);
+    transform: none;
+}
+
+/* body layout */
+.weather__body {
+    display: flex;
+    gap: 20px;
+}
+
+.weather__body-img img {
+    width: 100px;
+    height: 100px;
+    border: 1px solid rgb(230, 238, 245);
+    border-radius: 8px;
+}
+
+/* info */
+.info__city {
+    font-size: 22px;
+}
+
+.info__temperature {
+    font-size: 20px;
+    color: rgb(9, 91, 136);
+}
+
+.info__description {
+    color: rgb(100, 116, 139);
+}
+
+.info__error {
+    margin-top: 8px;
+    color: rgb(206, 6, 56);
+    display: inline-block;
+}
+
+/* forecast */
+.forecast__container {
+    margin-top: 30px;
+}
+
+.forecast-title {
+    margin-bottom: 15px;
+    font-size: 22px;
+    color: rgb(9, 91, 136);
+    text-align: center;
+}
+
+.forecast-list {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.forecast-item {
+    border: 1px solid rgb(230, 238, 245);
+    border-radius: 16px;
+    width: min(170px, 100%);
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(0, 119, 181, 0.08);
+    transition: transform .08s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+.forecast-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 119, 181, 0.15);
+    border-color: rgba(0, 119, 181, 0.35);
+}
+
+.date {
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: rgb(15, 23, 42);
+}
+
+.icon {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 6px;
+}
+
+.range {
+    margin-top: 6px;
+    font-size: 14px;
+    color: rgb(100, 116, 139);
+}
+
+@media (max-width: 450px) {
+    .forecast-item{
+        width: 100%;
+    }
+}

@@ -1,0 +1,46 @@
+.loader {
+    width: 160px;
+    height: 4px;
+    border-radius: 30px;
+    background-color: rgba(0, 0, 0, 0.12);
+    position: relative;
+    display: inline-block;
+    margin-top: 8px;
+}
+
+.loader::before {
+    content: "";
+    position: absolute;
+    background: rgb(0, 119, 181);
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    border-radius: 30px;
+    animation: moving 1s ease-in-out infinite;
+}
+
+@keyframes moving {
+    50% {
+        width: 100%;
+    }
+
+    100% {
+        width: 0;
+        right: 0;
+        left: unset;
+    }
+}
+
+/* loader visibility in grid */
+#loading {
+    display: none;
+}
+
+#loading:not([hidden]) {
+    display: inline-block;
+}
+
+.weather__body-info #loading {
+    grid-column: 1 / -1;
+}
